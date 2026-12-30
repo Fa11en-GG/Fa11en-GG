@@ -24,7 +24,7 @@ Here are a few things I’ve worked on (more coming soon!):
 -  [Online Library Management System](https://github.com/Fa11en-GG/Library-Management-System_CSE-370-project)
 -  [Cricket Player Position Prediction AI agent](https://github.com/Fa11en-GG/AI-Project-CSE-422-)
 -  [Real-estate Management System](https://github.com/Fa11en-GG/Software-Engineering-CSE-470-Project)
--  [Skill-Bridge](https://github.com/Fa11en-GG/SkillBridge-CSE_471-project)
+-  [Skill-Bridge](https://github.com/Fa11en-GG/SkillBridge-CSE_471_project)
 -  [AI model for bank marketing](https://github.com/Fa11en-GG/AI-model-for-Bank-Marketing--CSE-422)
 
 ---
